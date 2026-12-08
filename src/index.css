@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --color-crimson: #D80428;
+  --color-vivid: #E0003F;
+  --color-charcoal: #3F403F;
+  --color-burgundy: #8A0000;
+  --color-mist: #EDF2F4;
+  --color-cloud: #F8F8FA;
+
+  --font-display: "Sora", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #F8F8FA;
+    color: #3F403F;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button, a {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid #D80428;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

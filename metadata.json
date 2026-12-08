@@ -1,0 +1,6 @@
+{
+  "name": "Paw Harmony Veterinary Care",
+  "description": "Modern veterinary clinic offering compassionate preventive care, diagnostics, surgery, dentistry, and tailored healthcare for dogs and cats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
