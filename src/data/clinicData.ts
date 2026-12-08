@@ -1,5 +1,6 @@
-export const CLINIC_PHOTO_URL =
-  '/src/assets/images/clinic_interior_reception_1795265191249.jpg';
+import clinicReceptionPhoto from '../assets/images/clinic_interior_reception_1795265191249.jpg';
+
+export const CLINIC_PHOTO_URL = clinicReceptionPhoto;
 
 export interface ServiceItem {
   slug: string;
